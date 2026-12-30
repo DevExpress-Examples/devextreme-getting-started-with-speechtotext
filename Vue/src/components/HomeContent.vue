@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { ref } from 'vue';
 
-import 'devextreme/dist/css/dx.fluent.blue.light.css';
+import 'devextreme/dist/css/dx.fluent-next.blue.light.css';
 import { DxSpeechToText, type DxSpeechToTextTypes } from 'devextreme-vue/speech-to-text';
 import { DxTextArea } from 'devextreme-vue/text-area';
 import notify from 'devextreme/ui/notify';
