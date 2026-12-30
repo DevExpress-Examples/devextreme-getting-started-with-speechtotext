@@ -1,13 +1,12 @@
-import { Component, ChangeDetectionStrategy } from '@angular/core';
-import { DxSpeechToTextModule, type DxSpeechToTextTypes } from 'devextreme-angular/ui/speech-to-text';
-import { DxTextAreaModule } from 'devextreme-angular/ui/text-area';
+import { Component } from '@angular/core';
+import { DxSpeechToTextModule, DxTextAreaModule } from 'devextreme-angular';
+import type { DxSpeechToTextTypes } from 'devextreme-angular/ui/speech-to-text';
 import notify from 'devextreme/ui/notify';
 
 @Component({
     selector: 'app-root',
     templateUrl: './app.component.html',
     styleUrls: ['./app.component.scss'],
-    changeDetection: ChangeDetectionStrategy.Eager,
     imports: [DxSpeechToTextModule, DxTextAreaModule],
 })
 export class AppComponent {
