@@ -5,7 +5,7 @@
     "target": "ES2020",
     "useDefineForClassFields": true,
     "lib": ["ES2020", "DOM", "DOM.Iterable"],
-    "types": ["node", "estree", "dom-speech-recognition"],
+    "types": ["node", "estree", "dom-speech-recognition", "vitest/globals"],
     "module": "ESNext",
     "skipLibCheck": true,
     /* Bundler mode */
